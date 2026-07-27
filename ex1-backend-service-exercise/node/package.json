@@ -12,6 +12,6 @@
   "license": "ISC",
   "dependencies": {
     "express": "^4.17.1",
-    "nodemon": "^3.1.4"
+    "nodemon": "^3.1.14"
   }
 }
